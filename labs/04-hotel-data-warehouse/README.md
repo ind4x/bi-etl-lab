@@ -24,7 +24,9 @@ hotel-data-warehouse/
 │   └── transformations/               # Individual Kettle data transformation steps
 │       ├── dimensions/                # load-dim-time.ktr, load-dim-hotel.ktr, load-dim-client.ktr
 │       └── facts/                     # load-fact-reservation.ktr
-└── reports/                           # Analytical dashboards
+└── docs/                              # Lab report and analytical dashboard KPIs
+    ├── README.md                      # Dashboard KPI and design overview
+    ├── business-requirements-04.pdf   # Lab report on hotel DW visualization
     └── dashboard-kpis.txt             # KPI specifications and occupancy rate formulas
 ```
 
@@ -32,7 +34,7 @@ hotel-data-warehouse/
 
 - **`data-sources/`**: Operational extracts simulating legacy transactional databases.
 - **`etl-pipeline/`**: Modular Pentaho Data Integration (PDI) transformations handling surrogate key generation, data cleaning, date parsing, and fact table aggregations.
-- **`reports/`**: KPI definitions tracking Average Daily Rate (ADR), Revenue Per Available Room (RevPAR), and channel distribution.
+- **`docs/`**: Lab specification report and KPI definitions tracking Average Daily Rate (ADR), Revenue Per Available Room (RevPAR), and channel distribution.
 
 ---
 
